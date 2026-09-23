@@ -1,7 +1,7 @@
 <div align="center">
   <img height="150" src="profile_img.gif" alt="profile image" />
 
-  # 👋 hi there, i'm adrian, a mathematician and ai + ml engineer
+  # 👋 hi there, i'm adrian, an ai + ml engineer
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1200&center=true&vCenter=true&width=550&height=30&lines=building+plicara+labs%3A+an+ai+research+lab;reproducible+studies%2C+benchmarks%2C+and+tools;bayesian+optimization+%2B+adaptive+splines;llm+agents%2C+ai+harnesses%2C+and+document+understanding" alt="typing intro" />
 </div>
