@@ -10,7 +10,7 @@
 
 - 🔭 i build evaluations and tools for understanding when ai systems can be trusted. [plicara labs](https://plicara.ai/) is my independent ai research practice: reproducible studies, benchmarks, and practical tools.
 - 💼 lead ii data scientist at s&p global, working on document extraction and internal benchmarking for model evaluation. previously, i worked on experimentation and customer segmentation at zillow and held data-science leadership roles at coca-cola femsa.
-- 📄 applied mathematics at itam; msc in data science coursework completed in 2022, with my [bayesian-optimization thesis](https://github.com/AdrianTJ/BayesianOptim_BASS) expected in september 2026.
+- 📄 applied mathematics at itam; msc in data science coursework completed in 2022. my [bayesian-optimization thesis](https://github.com/AdrianTJ/BayesianOptim_BASS) is submitted, with the defense expected in q1 2027.
 - 🌱 learning econometric theory, systems design, and rust ([notes here](https://github.com/AdrianTJ/Rust-Learning) as i go).
 
 [personal website](https://adriantj.github.io/) · [experience / cv](https://adriantj.github.io/cv/) · [research](https://plicara.ai/research/)
